@@ -1,0 +1,187 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ROS2 specific
+install/
+build/
+log/
+.colcon_install_layout
+.colcon_build_layout
+
+# Mission files - IMPORTANT: Hide real missions
+missions/real_*
+missions/production_*
+missions/complete_*
+missions/*_full.geojson
+missions/birincitur.geojson
+missions/ikincitur.geojson
+missions/ucuncutur.geojson
+missions/kombinasyon_*.geojson
+missions/f_zone_mission.geojson
+
+# Config files - Hide real configurations
+config/real_*
+config/production_*
+config/*_complete.yaml
+config/*_full.json
+config/path_planner_params.yaml
+config/zone_neighbors.json
+
+# Source files - Hide complete implementations
+path_planner/path_planner_complete.py
+path_planner/advanced_*.py
+path_planner/production_*.py
+
+# Algorithm files
+algorithms/
+advanced_features/
+complete_implementation/
+
+# Test data and results
+test_results/
+performance_data/
+competition_data/
+
+# Documentation - Hide detailed docs
+docs/complete/
+docs/algorithms/
+docs/performance/
+
+# Log files
+*.log
+logs/
+*.bag
+*.db3
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Documentation build
+docs/_build/
+docs/build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.rope
+
+# Security and sensitive data
+*.key
+*.pem
+*.cert
+secrets/
+credentials/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# AUtomotion specific - Hide competition advantages
+competition_configs/
+secret_algorithms/
+performance_optimizations/
+team_strategies/

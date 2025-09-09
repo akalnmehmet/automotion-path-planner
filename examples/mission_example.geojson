@@ -1,0 +1,205 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "datum",
+        "description": "Referans Noktası - Tüm koordinatlar buraya göre hesaplanır",
+        "local_x": 0.0,
+        "local_y": 0.0,
+        "heading": 230.0,
+        "zone": "A",
+        "waypoint_type": "reference"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [29.50896659, 40.7903314]
+      }
+    },
+    {
+      "type": "Feature", 
+      "properties": {
+        "name": "start",
+        "description": "Araç başlangıç konumu - Yarışa buradan başlanır",
+        "local_x": 0.0,
+        "local_y": 0.0,
+        "heading": 230.0,
+        "zone": "A",
+        "waypoint_type": "start"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [29.50896659, 40.7903314]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "checkpoint_1", 
+        "description": "İlk kontrol noktası - D zone yakınında",
+        "local_x": -25.8,
+        "local_y": -32.1,
+        "heading": 90.0,
+        "zone": "D",
+        "waypoint_type": "checkpoint",
+        "task": "wait_2_seconds"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [29.5087245, 40.7900912]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "technical_area",
+        "description": "Teknik alan - Sensör testleri yapılacak",
+        "local_x": -45.2,
+        "local_y": -48.7,
+        "heading": 180.0,
+        "zone": "XI",
+        "waypoint_type": "technical",
+        "task": "sensor_calibration"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [29.5084321, 40.7899876]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "traffic_test_zone",
+        "description": "Trafik tabela test alanı",
+        "local_x": 15.3,
+        "local_y": -25.9,
+        "heading": 45.0,
+        "zone": "R",
+        "waypoint_type": "traffic_test",
+        "expected_signs": ["dur", "saga_mecburi", "yaya_gecidi"]
+      },
+      "geometry": {
+        "type": "Point", 
+        "coordinates": [29.5091234, 40.7901567]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "obstacle_course",
+        "description": "Engel aşma sahası",
+        "local_x": 28.7,
+        "local_y": -41.2,
+        "heading": 0.0,
+        "zone": "XS",
+        "waypoint_type": "obstacle_test",
+        "obstacles": ["static_obstacle", "moving_obstacle"]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [29.5092789, 40.7900123]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "bus_stop_1",
+        "description": "Birinci durak - Yolcu alma simülasyonu",
+        "local_x": -15.6,
+        "local_y": -35.8,
+        "heading": 270.0,
+        "zone": "DURAK1",
+        "waypoint_type": "service",
+        "task": "passenger_pickup",
+        "duration": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [29.5088912, 40.7900456]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "bus_stop_2", 
+        "description": "İkinci durak - Yolcu indirme simülasyonu",
+        "local_x": 8.9,
+        "local_y": -52.3,
+        "zone": "DURAK2",
+        "heading": 135.0,
+        "waypoint_type": "service", 
+        "task": "passenger_dropoff",
+        "duration": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [29.5090678, 40.7899234]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "final_checkpoint",
+        "description": "Son kontrol noktası - Yarış bitiş öncesi",
+        "local_x": 35.1,
+        "local_y": -18.4,
+        "heading": 315.0,
+        "zone": "Y",
+        "waypoint_type": "checkpoint",
+        "task": "final_system_check"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [29.5093456, 40.7901789]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "finish_park",
+        "description": "Park alanı - Yarış bitiş noktası",
+        "local_x": 19.519237,
+        "local_y": -18.66474,
+        "heading": 50.0,
+        "zone": "PARK",
+        "waypoint_type": "finish",
+        "task": "mission_complete"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [29.5091914, 40.79015839]
+      }
+    }
+  ],
+  "mission_metadata": {
+    "mission_name": "Complete Test Mission",
+    "version": "1.0",
+    "created_date": "2025-01-01",
+    "total_waypoints": 10,
+    "estimated_duration": "15-20 minutes",
+    "difficulty": "advanced",
+    "required_sensors": ["lidar", "camera", "gps", "imu"],
+    "required_features": ["traffic_signs", "obstacle_detection", "zone_navigation"],
+    "testing_scenarios": [
+      "basic_navigation",
+      "traffic_sign_compliance", 
+      "obstacle_avoidance",
+      "service_operations",
+      "emergency_procedures"
+    ],
+    "success_criteria": {
+      "waypoint_accuracy": "±2 meters",
+      "time_limit": "25 minutes",
+      "traffic_compliance": "100%",
+      "obstacle_avoidance": "100%",
+      "system_uptime": ">95%"
+    },
+    "coordinate_system": {
+      "datum": "WGS84",
+      "reference_point": [29.50896659, 40.7903314],
+      "local_coordinate_system": "cartesian_meters",
+      "heading_reference": "magnetic_north"
+    }
+  }
+}

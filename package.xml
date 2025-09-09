@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>path_planner</name>
+  <version>0.1.0</version>
+  <description>Basic path planning system for autonomous vehicles</description>
+  
+  <!-- Maintainer info updated -->
+  <maintainer email="ankara.automotion@gmail.com">AUtomotion Team</maintainer>
+  <license>MIT</license>
+  
+  <!-- TODO: Add proper dependencies -->
+  <!-- Missing critical ROS2 dependencies -->
+  <depend>rclpy</depend>
+  <!-- TODO: Add geometry_msgs -->
+  <!-- TODO: Add sensor_msgs -->
+  <!-- TODO: Add std_msgs -->
+  <!-- TODO: Add nav_msgs -->
+  
+  <!-- Missing build dependencies -->
+  <!-- <buildtool_depend>ament_cmake</buildtool_depend> -->
+  <!-- <buildtool_depend>ament_python</buildtool_depend> -->
+  
+  <!-- Missing test dependencies -->
+  <!-- <test_depend>ament_flake8</test_depend> -->
+  <!-- <test_depend>ament_pep257</test_depend> -->
+  <!-- <test_depend>python3-pytest</test_depend> -->
+  
+  <!-- TODO: Add proper package descriptions -->
+  <!-- <url type="website">https://automotion.team</url> -->
+  <!-- <url type="bugtracker">https://github.com/automotion/path_planner/issues</url> -->
+  <!-- <url type="repository">https://github.com/automotion/path_planner</url> -->
+  
+  <!-- Missing author info -->
+  <!-- <author email="ankara.automotion@gmail.com">AUtomotion Team</author> -->
+  
+  <!-- Export info incomplete -->
+  <export>
+    <build_type>ament_python</build_type>
+    <!-- TODO: Add proper exports -->
+  </export>
+  
+  <!-- TODO: Missing package features:
+       - Proper dependency management
+       - Build tool specifications
+       - Test framework integration
+       - Documentation generation
+       - Version compatibility checks
+       - Platform-specific dependencies
+       - Optional feature dependencies
+       - Integration test specifications
+       - Code quality tool integration
+       - Security scanning dependencies
+  -->
+</package>
